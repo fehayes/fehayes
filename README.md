@@ -1,4 +1,4 @@
-# Frederick Hayes
+# Frederick Hayes III
 
 I am a Data Scientist and independent AI researcher interested in adaptive intelligent systems, probabilistic machine learning, AI evaluation, and computational neuroscience.
 
